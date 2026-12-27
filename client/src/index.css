@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme { --font-sans: Poppins, system-ui, sans-serif; --color-brand: #4665ec; }
+:focus-visible { outline: 3px solid #243a94; outline-offset: 2px; }
+.field { display: block; width: 100%; min-height: 44px; border: 1px solid #9ca3af; border-radius: 4px; padding: 8px 12px; background: white; }
+.btn { min-height: 44px; border-radius: 4px; padding: 0 16px; background: var(--color-brand); color: white; font-weight: 500; }
+.btn:disabled { opacity: .6; }
